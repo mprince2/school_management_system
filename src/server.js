@@ -5,8 +5,6 @@ const studentroute = require('./routes/index');
 const app = express();
 
 app.get('/health', (req, res) => {
-    console.log('hello');
-    
     res.send('App is running')
 })
 app.use(express.json());
